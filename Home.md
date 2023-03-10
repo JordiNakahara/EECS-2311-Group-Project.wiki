@@ -8,6 +8,8 @@ Welcome to the EECS-2311-Group-Project wiki!
 
 ## Documentation
  - ITR2README.md is the planning document for iteration 2 and the latest one
+ - The system architecture diagram can be found under the resources tab
+ - The log file can be found under the resources tab
 
 ## Main code files
  - BMRCalulator.java is the BMRCalculator class and it falls under the business logic layer
